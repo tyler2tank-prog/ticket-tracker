@@ -12786,3 +12786,14 @@ snapshot_utc,source,event_id,hours_to_event,snapshot_local_weekday,snapshot_loca
 2026-12-30T22:22:53Z,ticketmaster,vvG10Z_13MRTJD,628.62,Wed,14,,,,,,,,onsale
 2026-12-30T22:22:53Z,ticketmaster,vvG10Z_13MwTE-,700.62,Wed,14,,,,,,,,onsale
 2026-12-30T22:22:53Z,ticketmaster,vvG10Z_13MzLIQ,724.62,Wed,14,,,,,,,,onsale
+2026-12-31T02:56:49Z,seatgeek,18116892,87.05,Wed,20,,,,,,0.934778787,0.911139476,normal
+2026-12-31T02:56:49Z,seatgeek,18495622,718.05,Wed,20,,,,,,0.7541126791,0.5891247775,normal
+2026-12-31T02:56:49Z,seatgeek,18996397,26.8,Wed,18,,,,,,0.8064676277,0.65022732,normal
+2026-12-31T02:56:49Z,ticketmaster,vvG1YZ_kwgDbLg,87.05,Wed,20,,,,,,,,onsale
+2026-12-31T02:56:49Z,ticketmaster,vvG1YZ_8wodfeC,766.55,Wed,20,,,,,,,,onsale
+2026-12-31T02:56:49Z,ticketmaster,vvG1YZ_8wuXdRQ,814.05,Wed,20,,,,,,,,onsale
+2026-12-31T02:56:49Z,ticketmaster,G5viZ_3nWaXvN,22.05,Wed,20,,,,,,,,onsale
+2026-12-31T02:56:49Z,ticketmaster,rZ7HnEZ1AfCoj0,23.05,Wed,20,44.47,,,44.47,,,,onsale
+2026-12-31T02:56:49Z,ticketmaster,G5viZ_3nW1rvn,24.05,Wed,20,,,,,,,,onsale
+2026-12-31T02:56:49Z,ticketmaster,1A9Zk4yGkeYhGMz,26.8,Wed,18,,,,,,,,onsale
+2026-12-31T02:56:49Z,ticketmaster,Z8ymWIMJlyZziZ7F7F,81.05,Thu,10,,,,,,,,offsale
